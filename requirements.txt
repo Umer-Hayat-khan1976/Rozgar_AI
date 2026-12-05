@@ -1,0 +1,9 @@
+anthropic
+streamlit>=1.40
+python-dotenv
+requests
+pandas
+pypdf
+python-docx
+reportlab
+tavily-python
