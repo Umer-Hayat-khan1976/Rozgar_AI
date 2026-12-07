@@ -1,17 +1,10 @@
-# Secrets
 .env
-.streamlit/secrets.toml
-
-# Environment and caches
-venv/
 .venv/
 __pycache__/
-*.pyc
-
-# Private user data (keep the folders, never the contents)
+*.py[cod]
+.streamlit/secrets.toml
 database/*.db
 uploads/*
-outputs/*
 !uploads/.gitkeep
+outputs/*
 !outputs/.gitkeep
-!database/.gitkeep
